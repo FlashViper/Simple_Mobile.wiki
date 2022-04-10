@@ -9,10 +9,27 @@ Now would be a good time to save the scene. Press [Ctrl/Command]+S. You will be 
 
 ## Parts of the Level
 
+- Background:
+- Tilemap:
+- Player:
+- LevelBounds
+- Checkpoint: 
+- GUI: 
+
 ### Adding Mechanics
+
+[in the `Mechanics` subfolder, should be *.tscn]
 
 ### Editing Children
 
+[Right click, select `editable children`]
+
 ## Decorating
 
+[not much decoration for now, but can use background layer]
+
 ## Adding the level to the game
+
+[open Levels/LevelOrder.txt]
+[add header with folder name]
+[add level name]
